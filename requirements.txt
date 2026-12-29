@@ -1,0 +1,10 @@
+# Python 3.8.20 (specified in the manuscript)
+# Install the appropriate PyTorch/CUDA build for your system.
+torch==2.4.1
+torchvision==0.19.1
+numpy
+pandas
+Pillow
+opencv-python
+scipy
+fvcore
