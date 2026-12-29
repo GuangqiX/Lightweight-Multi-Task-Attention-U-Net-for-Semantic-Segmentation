@@ -1,0 +1,405 @@
+{
+    "n_folds": 5,
+    "seed": 28,
+    "validation_target_ratio": 0.15,
+    "dataset_signature": [
+        {
+            "sample_id": "S01",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S02",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S03",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S04",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S041",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S05",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S051",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S06",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S061",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S07",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S08",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S09",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S091",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S10",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S101",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S11",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S111",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S12",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S121",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S13",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S14",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S15",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S16",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S17",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S18",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S181",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S19",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S20",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S21",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S22",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S23",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S24",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S241",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S25",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S251",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S26",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S261",
+            "image_count": 2
+        },
+        {
+            "sample_id": "S29",
+            "image_count": 3
+        },
+        {
+            "sample_id": "S30",
+            "image_count": 3
+        }
+    ],
+    "folds": [
+        {
+            "fold": 1,
+            "train_ids": [
+                "S01",
+                "S02",
+                "S03",
+                "S04",
+                "S07",
+                "S08",
+                "S10",
+                "S101",
+                "S111",
+                "S121",
+                "S13",
+                "S14",
+                "S16",
+                "S18",
+                "S181",
+                "S19",
+                "S20",
+                "S22",
+                "S24",
+                "S241",
+                "S25",
+                "S251",
+                "S26",
+                "S29",
+                "S30"
+            ],
+            "val_ids": [
+                "S051",
+                "S06",
+                "S061",
+                "S09",
+                "S11",
+                "S17"
+            ],
+            "test_ids": [
+                "S041",
+                "S05",
+                "S091",
+                "S12",
+                "S15",
+                "S21",
+                "S23",
+                "S261"
+            ]
+        },
+        {
+            "fold": 2,
+            "train_ids": [
+                "S01",
+                "S02",
+                "S03",
+                "S04",
+                "S05",
+                "S06",
+                "S061",
+                "S07",
+                "S08",
+                "S091",
+                "S101",
+                "S111",
+                "S12",
+                "S121",
+                "S13",
+                "S15",
+                "S16",
+                "S17",
+                "S181",
+                "S19",
+                "S21",
+                "S22",
+                "S23",
+                "S261",
+                "S30"
+            ],
+            "val_ids": [
+                "S041",
+                "S10",
+                "S20",
+                "S24",
+                "S241",
+                "S26"
+            ],
+            "test_ids": [
+                "S051",
+                "S09",
+                "S11",
+                "S14",
+                "S18",
+                "S25",
+                "S251",
+                "S29"
+            ]
+        },
+        {
+            "fold": 3,
+            "train_ids": [
+                "S02",
+                "S03",
+                "S04",
+                "S041",
+                "S05",
+                "S051",
+                "S06",
+                "S061",
+                "S07",
+                "S09",
+                "S091",
+                "S10",
+                "S101",
+                "S12",
+                "S13",
+                "S15",
+                "S16",
+                "S17",
+                "S18",
+                "S19",
+                "S21",
+                "S22",
+                "S25",
+                "S251",
+                "S26"
+            ],
+            "val_ids": [
+                "S11",
+                "S121",
+                "S14",
+                "S23",
+                "S261",
+                "S29"
+            ],
+            "test_ids": [
+                "S01",
+                "S08",
+                "S111",
+                "S181",
+                "S20",
+                "S24",
+                "S241",
+                "S30"
+            ]
+        },
+        {
+            "fold": 4,
+            "train_ids": [
+                "S01",
+                "S03",
+                "S041",
+                "S051",
+                "S06",
+                "S07",
+                "S08",
+                "S09",
+                "S091",
+                "S10",
+                "S11",
+                "S111",
+                "S12",
+                "S15",
+                "S17",
+                "S18",
+                "S181",
+                "S20",
+                "S21",
+                "S23",
+                "S24",
+                "S25",
+                "S26",
+                "S261",
+                "S29"
+            ],
+            "val_ids": [
+                "S04",
+                "S05",
+                "S14",
+                "S241",
+                "S251",
+                "S30"
+            ],
+            "test_ids": [
+                "S02",
+                "S061",
+                "S101",
+                "S121",
+                "S13",
+                "S16",
+                "S19",
+                "S22"
+            ]
+        },
+        {
+            "fold": 5,
+            "train_ids": [
+                "S01",
+                "S02",
+                "S05",
+                "S061",
+                "S08",
+                "S09",
+                "S091",
+                "S101",
+                "S11",
+                "S111",
+                "S121",
+                "S13",
+                "S14",
+                "S15",
+                "S16",
+                "S18",
+                "S181",
+                "S19",
+                "S21",
+                "S23",
+                "S24",
+                "S241",
+                "S251",
+                "S261",
+                "S29",
+                "S30"
+            ],
+            "val_ids": [
+                "S041",
+                "S051",
+                "S12",
+                "S20",
+                "S22",
+                "S25"
+            ],
+            "test_ids": [
+                "S03",
+                "S04",
+                "S06",
+                "S07",
+                "S10",
+                "S17",
+                "S26"
+            ]
+        }
+    ]
+}
